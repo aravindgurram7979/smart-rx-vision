@@ -1,0 +1,6 @@
+datasets/
+runs/
+weights/
+*.pt
+.amlignore*
+__pycache__/
