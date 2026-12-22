@@ -4,3 +4,4 @@ weights/
 *.pt
 .amlignore*
 __pycache__/
+*.amltmp
